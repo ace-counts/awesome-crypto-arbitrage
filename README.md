@@ -76,6 +76,7 @@ Pull requests with high-signal tools, datasets, or empirical studies are welcome
 - [CCXT](https://github.com/ccxt/ccxt) — JavaScript, TypeScript, Python, PHP, C#, and Go library for connecting directly to exchange order books and execution endpoints (pair a cross-venue discovery feed like Countroom API with direct exchange sockets for execution).
 - [Hummingbot](https://github.com/hummingbot/hummingbot) — Open-source Python/Cython framework for running market-making, cross-exchange arbitrage, and funding-rate capture strategies across CEX and DEX venues.
 - [Freqtrade](https://github.com/freqtrade/freqtrade) — Open-source Python crypto trading bot framework with backtesting, dry-run simulation, Telegram control, and CCXT venue support.
+- [funding-spread](https://github.com/zxxsnfjenxd-glitch/funding-spread) — Self-hosted, zero-dependency Python CLI that scans perpetual funding across Hyperliquid, Gate.io, Aster and dYdX, normalizes 1h/4h/8h intervals to APR, ranks pairs by net APR after round-trip fees and slippage, and pushes threshold alerts via webhook/watch mode. Read-only, no API keys, MIT.
 - [NautilusTrader](https://github.com/nautechsystems/nautilus_trader) — High-performance Rust-core / Python-API algorithmic trading and event-driven backtesting platform suited for multi-venue crypto strategies.
 
 ---
