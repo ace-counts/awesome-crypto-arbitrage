@@ -95,6 +95,7 @@ Pull requests with high-signal tools, datasets, or empirical studies are welcome
 
 ## Interactive Calculators
 
+- [BTCMox Arbitrage Break-Even Spread Calculator](https://www.btcmox.com/arbitrage-break-even-spread-calculator/) — Calculates the minimum Bitcoin sell price and gross spread needed to cover both trading fees and fixed costs for a given trade size.
 - [Countroom Round-Trip Arbitrage Profit Calculator](https://countroom.org/articles/arbitrage-profit-after-fees-slippage) — Calculates real round-trip arbitrage profit after taker fees and slippage across all four fills, entry/exit gaps, trade size, and holding costs.
 - [Countroom Funding Arbitrage Break-Even Calculator](https://countroom.org/articles/funding-arbitrage-break-even) — Computes exact break-even days required for a net funding APR spread to pay back four round-trip taker fees and entry spread costs.
 - [Yieldo Funding Arbitrage Execution Calculator](https://yieldo.me/tools/funding-arbitrage-calculator) — Estimates funding carry net of taker fees and user-specified execution budgets.
