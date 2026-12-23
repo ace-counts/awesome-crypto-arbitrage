@@ -77,6 +77,7 @@ Pull requests with high-signal tools, datasets, or empirical studies are welcome
 - [Hummingbot](https://github.com/hummingbot/hummingbot) — Open-source Python/Cython framework for running market-making, cross-exchange arbitrage, and funding-rate capture strategies across CEX and DEX venues.
 - [Freqtrade](https://github.com/freqtrade/freqtrade) — Open-source Python crypto trading bot framework with backtesting, dry-run simulation, Telegram control, and CCXT venue support.
 - [NautilusTrader](https://github.com/nautechsystems/nautilus_trader) — High-performance Rust-core / Python-API algorithmic trading and event-driven backtesting platform suited for multi-venue crypto strategies.
+- [Siebly Exchange SDKs](https://github.com/sieblyio) — Open-source (MIT) TypeScript/Node.js REST and WebSocket SDKs for 10 crypto exchanges (Binance, Bybit, OKX, Bitget, KuCoin, Gate.io, Coinbase, Kraken, HTX, and Hyperliquid), with typed endpoints, request signing, and automatic WebSocket reconnects.
 
 ---
 
