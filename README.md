@@ -67,6 +67,7 @@ Pull requests with high-signal tools, datasets, or empirical studies are welcome
 - [Countroom `llms.txt`](https://countroom.org/llms.txt) & [`llms-api.txt`](https://countroom.org/llms-api.txt) — Structured machine-readable documentation engineered for LLM retrieval and zero-hallucination code generation.
 - [Sharpe MCP](https://www.sharpe.ai/pricing) — MCP integration exposing Sharpe's derivatives funding, basis, and borrow tables to Claude, Cursor, and ChatGPT (`$29/mo+`).
 - [Model Context Protocol Specification](https://modelcontextprotocol.io/) — Open protocol standard for connecting AI assistants and agent loops to live market-data sources and deterministic tools.
+- [SwapRoute MCP](https://github.com/BotShelfVampire/swaproute-mcp) — Non-custodial swap MCP server and CLI for AI agents and bots. Returns live swap quotes and unsigned transactions that the caller's own wallet signs. Same-chain quotes via KyberSwap or ParaSwap carry only the 0.25% SwapRoute fee; LI.FI routes add LI.FI's own 0.25%. Fee breakdown: [fees.json](https://botshelfvampire.com/fees.json).
 
 ---
 
