@@ -36,6 +36,7 @@ Pull requests with high-signal tools, datasets, or empirical studies are welcome
 
 - [Countroom Live Funding](https://countroom.org/funding-rates) — Free public funding rate tables normalized to APR across 1h, 4h, and 8h venues, with settled 24h/7d history for flagship markets ([BTC](https://countroom.org/funding-rates/BTC), [ETH](https://countroom.org/funding-rates/ETH), [SOL](https://countroom.org/funding-rates/SOL)).
 - [arb.sh](https://arb.sh/funding/arbitrage) — Public funding arbitrage screener covering 63 CEX and perp DEX venues with Paid 7d and Net 7d rankings after estimated taker fees and slippage.
+- [PerpHQ](https://perphq.com/en/funding) — Compares perpetual funding across five exchanges on an 8-hour basis, with a [methodology](https://perphq.com/en/methodology) for converting 1h, 4h and 8h rates.
 - [Sharpe](https://www.sharpe.ai/products/funding-rates) — Free derivatives terminal covering funding across 35 CEX and perp DEX venues, dated-futures basis, calendar spreads, borrow rates, and net-APR arbitrage boards.
 - [FundingView](https://fundingview.app/) — Delta-neutral perpetual funding screener and backtester focused on perp DEXs (16 perp DEXs free; 11 CEXs and `$500k`–`$1M` order-book slippage on `$21.11/mo` Premium).
 - [Loris Tools](https://loris.tools/funding/arbitrage) — Perpetual funding scanner and historical backtester covering 43+ venues (heavy perp DEX coverage) with 8h-normalized basis points.
