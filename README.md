@@ -49,6 +49,7 @@ Pull requests with high-signal tools, datasets, or empirical studies are welcome
 
 ## Market Data & Arbitrage APIs
 
+- [Arbitron Finance open data](https://arbitron.finance/data) — Free, no-key JSON and CSV files of spot price gaps for 48 coins across 18 exchanges, read from order books for a `$250` order, plus a daily gap index (gaps are before trading fees and transfer costs). [OpenAPI 3.1 spec](https://arbitron.finance/data/openapi.json).
 - [Countroom Market Data & Arbitrage API](https://countroom.org/api) — Standalone read-only REST + WebSocket arbitrage and funding API across 55+ CEX, DEX, and RWA venues (`$100/mo`, zero exchange keys). Includes 27 REST endpoints (`GET`/`HEAD`) + 2 concurrent `wss://countroom.org/api/v2/ws` ranked delta streams (up to 500 rows), `5 req/s` REST, `1 req/s` history, `8 GiB/day`, `3 IP subnets/30m`, exact venue decimal strings (never `float64`), strict `null`-with-reason provenance, and zero-key public endpoints (`/api/v1/venues`, `/api/v1/preview`, `/api/v1/status`).
   - [OpenAPI 3.1 Specification (`openapi.json`)](https://countroom.org/openapi.json) — Machine-readable schema for all 27 REST routes, data contracts, and error codes.
   - [LLM & Coding Agent Integration Spec (`llms-api.txt`)](https://countroom.org/llms-api.txt) — Complete protocol guide for coding agents, including `/api/v2/ws` state-machine rules and invariant checklists.
