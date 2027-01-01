@@ -30,6 +30,7 @@ Pull requests with high-signal tools, datasets, or empirical studies are welcome
 - [VoltArb](https://www.voltarb.com/) — CEX–DEX and DEX–DEX spread scanner across ~30 venues with Telegram Mini App and a separate net-profit tracker (`$29/mo`, 60-second delayed free tier).
 - [Arbi.TEAM](https://arbi.team/) — Cross-exchange spread scanner across 38 exchanges with deal-amount filtering, transfer status checks, and sound alerts (`$30/30d`).
 - [ArbiScreen](https://arbiscreen.com/) — Web scanner covering 11 global and 6 regional exchanges (including Luno, VALR, BtcTurk, and WazirX) with spot, futures, and funding (`Pro 65/mo`, `$149/mo` Premium, 5-pair free tier).
+- [ArbTide](https://arbtide.com/) — Spot, perpetual, funding and cash-and-carry scanner across 35 CEX and perp DEX venues with spreads after taker fees (scanners open without an account, exchanges of the 10 best routes on Pro).
 - [P2P Army](https://p2p.army/en) — Combined P2P, CEX, DEX, and perpetual funding scanner covering 35+ exchanges, 9 P2P markets, and 28 futures venues (`$199/mo` DEX/CEX/Futures).
 
 ### Dedicated Perpetual Funding Screeners
