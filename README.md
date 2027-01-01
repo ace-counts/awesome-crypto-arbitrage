@@ -44,6 +44,8 @@ Pull requests with high-signal tools, datasets, or empirical studies are welcome
 - [ArtemonTools](https://artemontools.com/en/funding) — Public funding screener pairing predicted spreads with 24h, 7d, and 30d realized funding windows.
 - [Yieldo](https://yieldo.me/arbitrage/funding) — Public funding arbitrage table comparing annualized same-time hourly rates across CEX and perp DEX pairs.
 - [Funding Rates](https://fundingrates.app/funding-rate-arbitrage/) — Lightweight public tracker displaying the widest gross cross-venue funding gap per asset.
+- [YikeBit Funding Rate & Squeeze Radar](https://yikebit.com/tools/funding) — Free perpetual funding-rate radar comparing live rates on OKX, Bitget and Hyperliquid, with crowded long/short warnings and cross-venue funding spreads.
+
 
 ---
 
