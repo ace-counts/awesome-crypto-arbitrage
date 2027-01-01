@@ -46,7 +46,6 @@ Pull requests with high-signal tools, datasets, or empirical studies are welcome
 - [Funding Rates](https://fundingrates.app/funding-rate-arbitrage/) — Lightweight public tracker displaying the widest gross cross-venue funding gap per asset.
 - [YikeBit Funding Rate & Squeeze Radar](https://yikebit.com/tools/funding) — Free perpetual funding-rate radar comparing live rates on OKX, Bitget and Hyperliquid, with crowded long/short warnings and cross-venue funding spreads.
 
-
 ---
 
 ## Market Data & Arbitrage APIs
